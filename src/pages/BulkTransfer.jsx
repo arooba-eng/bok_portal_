@@ -122,7 +122,7 @@ const BulkTransfer = ({ user, setUser, transactions, setTransactions, pendingBat
                         amount: row[3], // <--- Fixed: TRANSAMOUNT is at Index 3
                         bankCode: row[4],
                         custRef: row[5],
-                        bank: 'BOK',
+                        bank: 'BML',
                         status: 'pending'
                     };
                 }
@@ -189,8 +189,8 @@ const BulkTransfer = ({ user, setUser, transactions, setTransactions, pendingBat
 
         // Add Header
         doc.setFontSize(18);
-        doc.setTextColor(0, 51, 102); // BOK Blue
-        doc.text('First Women Bank - Bulk Transfer Report', 14, 20);
+        doc.setTextColor(0, 51, 102); // BML Blue
+        doc.text('Bank Makramah Limited - Bulk Transfer Report', 14, 20);
 
         doc.setFontSize(11);
         doc.setTextColor(100);
@@ -200,7 +200,7 @@ const BulkTransfer = ({ user, setUser, transactions, setTransactions, pendingBat
         // Add Table
         const tableData = localTransactions.map(tx => [
             tx.date || '-',
-            tx.bank || 'BOK',
+            tx.bank || 'BML',
             tx.accountNumber || '-',
             tx.beneName || '-',
             `PKR ${parseFloat(tx.amount || 0).toLocaleString()}`,

@@ -62,7 +62,7 @@ const Login = ({ onLogin }) => {
 
           <Box
             component="img"
-            src="/FirstWomen.jpg"
+            src="/bankmakramah.png"
             sx={{
               width: 180,
               mb: 4,
@@ -80,7 +80,7 @@ const Login = ({ onLogin }) => {
             variant="h6"
             sx={{ opacity: 0.9, textAlign: 'center', color: "white" }}
           >
-            Experience secure and seamless banking with The First Women Bank.
+            Experience secure and seamless banking with The Bank Makramah Limited.
           </Typography>
 
         </Grid>
@@ -117,7 +117,7 @@ const Login = ({ onLogin }) => {
               >
                 <Box
                   component="img"
-                  src="/FirstWomen.jpg"
+                  src="/bankmakramah.png"
                   sx={{ width: 140 }}
                 />
               </Box>
@@ -180,7 +180,7 @@ const Login = ({ onLogin }) => {
 
             <Box sx={{ mt: 4, textAlign: 'center' }}>
               <Typography variant="caption" color="text.secondary">
-                © 2026 First Women Bank. All rights reserved.
+                © 2026 Bank Makramah Limited. All rights reserved.
               </Typography>
             </Box>
           </Container>

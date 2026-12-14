@@ -11,14 +11,14 @@ const theme = createTheme({
       secondary: '#6C757D', // Secondary / Muted Text
     },
     primary: {
-      main: '#800033',          // Primary Maroon/Deep Burgundy (Main logo icon)
-      light: '#A3335C',         // Lighter Maroon tint
-      dark: '#540021',          // Dark Maroon shade
+      main: '#06703e',          // Primary Maroon/Deep Burgundy (Main logo icon)
+      light: '#0b9555',         // Lighter Maroon tint
+      dark: '#075430',          // Dark Maroon shade
       contrastText: '#FFFFFF',
     },
     secondary: {
-      main: '#4A1525',          // Deep Plum Accent (Extracted shadow tone)
-      light: '#733345',
+      main: '#075430',          // Deep Plum Accent (Extracted shadow tone)
+      light: '#0b9555',
       dark: '#280A13',
       contrastText: '#FFFFFF',
     },
@@ -29,10 +29,10 @@ const theme = createTheme({
   },
   typography: {
     fontFamily: '"Roboto", "Helvetica", "Arial", sans-serif',
-    h1: { fontWeight: 700, color: '#800033' }, // Updated to Primary Maroon
-    h2: { fontWeight: 700, color: '#800033' },
-    h3: { fontWeight: 700, color: '#800033' },
-    h4: { fontWeight: 700, color: '#800033', letterSpacing: '-0.02em' },
+    h1: { fontWeight: 700, color: '#06703e' }, // Updated to Primary Maroon
+    h2: { fontWeight: 700, color: '#06703e' },
+    h3: { fontWeight: 700, color: '#06703e' },
+    h4: { fontWeight: 700, color: '#06703e', letterSpacing: '-0.02em' },
     h5: { fontWeight: 600, color: '#1A1A1A' },
     h6: { fontWeight: 600, color: '#1A1A1A' },
     subtitle1: { fontWeight: 500, color: '#6C757D' },
@@ -71,11 +71,11 @@ const theme = createTheme({
           '&:hover': { boxShadow: '0px 4px 12px rgba(128, 0, 51, 0.2)' }, // Maroon shadow on hover
         },
         containedPrimary: {
-          backgroundColor: '#800033',
-          '&:hover': { backgroundColor: '#540021' },
+          backgroundColor: '#06703e',
+          '&:hover': { backgroundColor: '#075430' },
         },
         containedSecondary: {
-          backgroundColor: '#4A1525',
+          backgroundColor: '#075430',
           color: '#FFFFFF',
           '&:hover': { backgroundColor: '#280A13' },
         },
@@ -85,7 +85,7 @@ const theme = createTheme({
       styleOverrides: {
         root: {
           backgroundColor: '#FFFFFF',
-          color: '#800033', // Primary Maroon text on white header
+          color: '#06703e', // Primary Maroon text on white header
           boxShadow: '0px 2px 10px rgba(0,0,0,0.05)',
         },
       },
@@ -97,7 +97,7 @@ const theme = createTheme({
             borderRadius: 12,
             backgroundColor: '#FAFAFA',
             '&.Mui-focused fieldset': {
-              borderColor: '#800033', // Primary Maroon focus border
+              borderColor: '#06703e', // Primary Maroon focus border
               borderWidth: '2px',
             },
           },

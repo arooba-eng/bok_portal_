@@ -6,12 +6,12 @@ export const users = [
         role: 'user',
         hierarchy: 'Maker',
         institutionId: 'INST001',
-        accountNumber: 'PK12BOKK12345678901234',
+        accountNumber: 'PK12BMLK12345678901234',
         email: 'aroobakhan@innovarge.com',
         otp: '123456',
         accounts: [
-            { accountNumber: 'PK12BOKK12345678901234', title: 'Corporate Current Account' },
-            { accountNumber: 'PK12BOKK00001111222233', title: 'Payroll Account' }
+            { accountNumber: 'PK12BMLK12345678901234', title: 'Corporate Current Account' },
+            { accountNumber: 'PK12BMLK00001111222233', title: 'Payroll Account' }
         ]
     },
      {
@@ -21,12 +21,12 @@ export const users = [
         role: 'user',
         hierarchy: 'Maker',
         institutionId: 'INST001',
-        accountNumber: 'PK12BOKK12345678905434',
+        accountNumber: 'PK12BMLK12345678905434',
         email: 'raza@gmail.com',
         otp: '123456',
         accounts: [
-            { accountNumber: 'PK12BOKK12345678905434', title: 'Corporate Current Account' },
-            { accountNumber: 'PK12BOKK00001111222233', title: 'Payroll Account' }
+            { accountNumber: 'PK12BMLK12345678905434', title: 'Corporate Current Account' },
+            { accountNumber: 'PK12BMLK00001111222233', title: 'Payroll Account' }
         ]
     },
     {
@@ -36,11 +36,11 @@ export const users = [
         role: 'user',
         hierarchy: 'Checker/Approver',
         institutionId: 'INST001',
-        accountNumber: 'PK12BOKK12345678901234',
+        accountNumber: 'PK12BMLK12345678901234',
         email: 'tasawur@kuickpay.com',
         otp: '123456',
         accounts: [
-            { accountNumber: 'PK12BOKK12345678901234', title: 'Corporate Current Account' }
+            { accountNumber: 'PK12BMLK12345678901234', title: 'Corporate Current Account' }
         ]
     },
       {
@@ -50,11 +50,11 @@ export const users = [
         role: 'user',
         hierarchy: 'Checker/Approver',
         institutionId: 'INST001',
-        accountNumber: 'PK12BOKK12345678900984',
+        accountNumber: 'PK12BMLK12345678900984',
         email: 'faisal@gmail.com',
         otp: '123456',
         accounts: [
-            { accountNumber: 'PK12BOKK12345678900984', title: 'Corporate Current Account' }
+            { accountNumber: 'PK12BMLK12345678900984', title: 'Corporate Current Account' }
         ]
     },
     {
@@ -62,7 +62,7 @@ export const users = [
         password: 'admin123',
         name: 'Bank Administrator',
         role: 'admin',
-        email: 'admin@bok.com.pk'
+        email: 'admin@BML.com.pk'
     }
 ];
 

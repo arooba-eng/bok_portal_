@@ -16,7 +16,7 @@ const Header = ({ user, onLogout }) => {
                 >
                     <Box
                         component="img"
-                        src="/FirstWomen.jpg"
+                        src="/bankmakramah.png"
                         alt="Bank of Khyber"
                         sx={{ height: { xs: 50, md: 50 }, mr: 2 }}
                     />

@@ -18,12 +18,12 @@ const Dashboard = ({ user, transactions, pendingBatches = [], balance = 0 }) => 
         const doc = new jsPDF();
 
         // Header
-        doc.setFillColor(0, 33, 71); // BOK Dark Blue
+        doc.setFillColor(0, 33, 71); // BML Dark Blue
         doc.rect(0, 0, 210, 40, 'F');
 
         doc.setFontSize(22);
         doc.setTextColor(255, 255, 255);
-        doc.text('First Women Bank', 105, 20, { align: 'center' });
+        doc.text('Bank Makramah Limited', 105, 20, { align: 'center' });
         doc.setFontSize(12);
         doc.text('Transaction Receipt', 105, 30, { align: 'center' });
 
@@ -31,7 +31,7 @@ const Dashboard = ({ user, transactions, pendingBatches = [], balance = 0 }) => 
         doc.setTextColor(0, 0, 0);
         doc.setFontSize(10);
         doc.text(`Date: ${tx.date}`, 14, 50);
-        doc.text(`Transaction ID: BOK-${tx.id || Math.floor(Math.random() * 1000000)}`, 14, 55);
+        doc.text(`Transaction ID: BML-${tx.id || Math.floor(Math.random() * 1000000)}`, 14, 55);
 
         autoTable(doc, {
             startY: 65,
@@ -54,7 +54,7 @@ const Dashboard = ({ user, transactions, pendingBatches = [], balance = 0 }) => 
         const finalY = doc.lastAutoTable.finalY + 15;
         doc.text('This is a computer-generated receipt and does not require a signature.', 105, finalY, { align: 'center' });
 
-        doc.save(`BOK_Receipt_${tx.id}.pdf`);
+        doc.save(`BML_Receipt_${tx.id}.pdf`);
     };
 
     return (

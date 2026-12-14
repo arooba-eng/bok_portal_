@@ -40,7 +40,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
     const [beneName, setBeneName] = useState('');
     const [beneAccountTitle, setBeneAccountTitle] = useState('');
     const [amount, setAmount] = useState('');
-    const [bankCode, setBankCode] = useState('BOK');
+    const [bankCode, setBankCode] = useState('BML');
     const [bankNameField, setBankNameField] = useState('');
     const [custRef, setCustRef] = useState('');
     const [ref1, setRef1] = useState('');
@@ -61,7 +61,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
         setProductName(val);
         if (val === 'INTERNAL FUNDS TRANSFER') {
             setFileTemplate('IFT-STANDARD');
-            setBankCode('BOK');
+            setBankCode('BML');
         } else if (val === 'INTER BANK FUNDS TRANSFER') {
             setFileTemplate('IBFT-STANDARD');
             setBankCode('');
@@ -89,7 +89,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
         // Simulate API call to verify account
         setTimeout(() => {
             if (productName === 'INTERNAL FUNDS TRANSFER') {
-                // Internal BOK Simulation
+                // Internal BML Simulation
                 if (beneAccNo.includes('123')) {
                     setBeneAccountTitle('Syed Ahmed Ali');
                     setBeneName('Syed Ahmed Ali');
@@ -97,7 +97,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
                     setBeneAccountTitle('Innovarge Technologies');
                     setBeneName('Innovarge Technologies');
                 } else {
-                    setError('BOK Account not found. Please check the number.');
+                    setError('BML Account not found. Please check the number.');
                     setOpenErrorDialog(true);
                     setBeneAccountTitle('');
                 }
@@ -172,7 +172,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
                         date: transactionDate,
                         beneName: beneName,
                         accountNumber: beneAccNo,
-                        bank: bankCode || 'BOK',
+                        bank: bankCode || 'BML',
                         bankName: bankNameField,
                         amount: transferAmount,
                         custRef: custRef,
@@ -195,12 +195,12 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
         const doc = new jsPDF();
 
         // Header
-        doc.setFillColor(0, 33, 71); // BOK Dark Blue
+        doc.setFillColor(0, 33, 71); // BML Dark Blue
         doc.rect(0, 0, 210, 40, 'F');
 
         doc.setFontSize(22);
         doc.setTextColor(255, 255, 255);
-        doc.text('First Women Bank', 105, 20, { align: 'center' });
+        doc.text('Bank Makramah Limited', 105, 20, { align: 'center' });
         doc.setFontSize(12);
         doc.text('Transaction Acknowledgement Receipt', 105, 30, { align: 'center' });
 
@@ -208,7 +208,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
         doc.setTextColor(0, 0, 0);
         doc.setFontSize(10);
         doc.text(`Date: ${new Date().toLocaleString()}`, 14, 50);
-        doc.text(`Reference No: BOK-${Date.now()}`, 14, 55);
+        doc.text(`Reference No: BML-${Date.now()}`, 14, 55);
 
         autoTable(doc, {
             startY: 65,
@@ -218,7 +218,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
                 ['Debit Account', maskAccountNumber(debitAccount)],
                 ['Beneficiary Name', beneName],
                 ['Beneficiary Account', beneAccNo],
-                ['Bank', bankCode || 'BOK'],
+                ['Bank', bankCode || 'BML'],
                 ['Amount', `PKR ${parseFloat(amount || 0).toLocaleString()}`],
                 ['Status', 'Submitted for Approval'],
                 ['Transaction Date', transactionDate],
@@ -235,7 +235,7 @@ const SingleTransfer = ({ user, setUser, transactions, setTransactions, pendingB
         doc.text('This is a computer-generated acknowledgement and does not require a signature.', 105, finalY, { align: 'center' });
         doc.text('The transaction is subject to final approval by the authorized checker.', 105, finalY + 5, { align: 'center' });
 
-        doc.save(`BOK_Receipt_${beneName || 'Transfer'}.pdf`);
+        doc.save(`BML_Receipt_${beneName || 'Transfer'}.pdf`);
     };
 
     const handleReset = () => {
